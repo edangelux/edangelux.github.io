@@ -1,0 +1,4 @@
+Contact: https://github.com/edangelux
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: es, en
+Canonical: https://edangelux.github.io/.well-known/security.txt

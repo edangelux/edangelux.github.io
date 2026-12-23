@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edangelux.github.io/sitemap.xml
