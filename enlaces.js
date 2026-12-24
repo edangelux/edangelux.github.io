@@ -1,4 +1,7 @@
 const E={
+ nuevoyt:["YouTube","https://www.youtube.com/watch?v=ygVn8AkSJrs"],
+ nuevott:["TikTok","https://www.tiktok.com/@edangeluxx"],
+ nuevoig:["Instagram","https://www.instagram.com/edangelux/"],
  spotify:["Spotify","https://open.spotify.com/album/7KGzp5AjMrZU8mlrvOy3yQ"],
  apple:["Apple Music","https://music.apple.com/us/album/si-tuviera-amnesia-single/6831419854"],
  ytmusic:["YouTube Music","https://music.youtube.com/playlist?list=OLAK5uy_lTBzMUpz1pSZVR43WLpkBNC3Hz62Mlq4c"],
